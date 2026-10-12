@@ -1,6 +1,4 @@
 # Credits
-[Home](Home) | [DevLog](Devlog) | [Project Repository](https://github.com/8Bitsian/OpenSky)
-***
 ## Acknowledgements
 [@BroCodez]() on YouTube for providing the 12 hour Python tutorial that included the Weather API Project that started it all.
 
