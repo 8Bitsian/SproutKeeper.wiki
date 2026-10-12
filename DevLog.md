@@ -9,4 +9,4 @@ Development is also documented on Twitch and YouTube on my channels @8BitSoftwar
 SproutKeeper is currently under active development.
 
 ## Milestone Progress
-[ ] Create the initial PyQt6 graphical user interface
+- [ ] Create the initial PyQt6 graphical user interface
