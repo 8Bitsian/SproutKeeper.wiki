@@ -1,4 +1,4 @@
-**SproutKeeper Wiki**
+### SproutKeeper Wiki
 
 [Home](Home) · [Credits](Credits) · [Devlog](Devlog)
 
