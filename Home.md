@@ -1,7 +1,4 @@
 # Welcome to the SproutKeeper Wiki!
-[Credits](Credits) | [DevLog](Devlog) | [Project Repository](https://github.com/8Bitsian/SproutKeeper)
-***
-
 SproutKeeper is a desktop plant nursery application built with Python and PyQt6.
 
 The application currently supports:
